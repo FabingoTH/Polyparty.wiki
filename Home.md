@@ -28,29 +28,29 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 ## Game-Logic: 
 
-### 0. Allgemein
+### Allgemein
 
-0.0 Game Interface? ("Choose Your Character", Win Screen, etc.)
+- Game Interface? ("Choose Your Character", Win Screen, etc.)
 
-0.2 2-Spieler-Lösung (Kamera/Scene Graph wie?)
+- 2-Spieler-Lösung (Kamera/Scene Graph wie?)
 
-### 1. Overworld/Hub
+### Overworld/Hub
 
-1.1 "Press Button to start game" (?) und Teleportierung (von Overworld zu einzelnen Games) -> Kamerapositionen [M]
+- "Press Button to start game" (?) und Teleportierung (von Overworld zu einzelnen Games) -> Kamerapositionen [M]
 
-1.2 Collision (statisch, für nicht-bewegende Objekte z.B. Bäume im Garten) [M]
+- Collision (statisch, für nicht-bewegende Objekte z.B. Bäume im Garten) [M]
 
-### 2. Springseil
+### Springseil
 
-2.1 Springen (gravity faken maybe) 
+- Springen (gravity faken maybe) 
 
-2.2 Timing beim Springen (oder Collision)
+- Timing beim Springen (oder Collision)
 
-2.3 Seil animieren
+- Seil animieren
 
-2.4 allg. Game Logic (wann verloren/gewonnen, etc.)
+- allg. Game Logic (wann verloren/gewonnen, etc.)
 
-2.5 fixed Cam 
+- fixed Cam 
 
 3.4 Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (dem Gartenschlauch entsprechendes Seil in grün o.ä.)
 
