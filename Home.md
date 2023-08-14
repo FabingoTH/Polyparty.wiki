@@ -6,19 +6,21 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 # TODOS [M:Meike; Fa:Fabian; Fe:Felix]
 
 
-### - Modelle zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M - DONE für Overworld]
+### Modelle 
+
+- zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M - DONE für Overworld]
+
+- Spielfiguren raussuchen und in OpenGL laden
 
 
-### - Spielfiguren raussuchen und Modelle einfügen
+### Shaderimplementierung
 
+- Cel-Shading (Toon Shading) und/oder Shadow-Mapping angucken
+- Licht/Schatten (Tageslicht)
 
-### - Shaderimplementierung: Cel-Shading und/oder Shadow-Mapping angucken
+### Skybox-Implementierung 
+- mit extra Code oder einfache Kugel mit Textur [Fa - DONE (erstmal)]
 
-
-### - Skybox-Implementierung [Fa - DONE (erstmal)]
-
-
-### - Licht/Schatten (Tageslicht)
 
 
 ## Game-Logic: 
