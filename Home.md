@@ -11,7 +11,7 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 - zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M - DONE für Overworld]
 
-- Spielfiguren raussuchen und in OpenGL laden
+- Spielfiguren raussuchen und in OpenGL laden [M]
 
 
 ### Shaderimplementierung
