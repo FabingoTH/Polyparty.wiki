@@ -9,7 +9,7 @@ TODOS [M:Meike; Fa:Fabian; Fe:Felix]
 **- Modelle zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M - DONE für Overworld]**
 
 
-**- Spielfiguren raussuchen und Modelle einfügen **
+**- Spielfiguren raussuchen und Modelle einfügen**
 
 
 **- Shaderimplementierung: Cel-Shading und/oder Shadow-Mapping angucken**
