@@ -51,17 +51,17 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 - fixed Cam 
 
-3.4 Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (dem Gartenschlauch entsprechendes Seil in grün o.ä.)
+- Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (dem Gartenschlauch entsprechendes Seil in grün o.ä.)
 
-### 3. Sortierspiel
+### Sortierspiel
 
-3.1 Interaktion mit Objekten/Gegenständen (drag&drop? oder mit keys?)
+- Interaktion mit Objekten/Gegenständen (drag&drop? oder mit keys?)
 
-3.2 fixed Cam (Perspektivenwechsel - first person?)
+- fixed Cam (Perspektivenwechsel - first person?)
 
-3.3 allg. Game Logic (Wie wird die Ordnung der Gegenstände geprüft? Wie wird die Richtigkeit überprüft? Zeitlimit? Abbruch wenn einer alles richtig hat? ...)
+- allg. Game Logic (Wie wird die Ordnung der Gegenstände geprüft? Wie wird die Richtigkeit überprüft? Zeitlimit? Abbruch wenn einer alles richtig hat? ...)
 
-3.4 Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (vllt. gleiche Gegenstände o.ä.)
+- Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (vllt. gleiche Gegenstände o.ä.)
 
 
 
