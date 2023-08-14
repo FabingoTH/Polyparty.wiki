@@ -21,7 +21,7 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 ### - Licht/Schatten (Tageslicht)
 
 
-### - Game-Logic: 
+## Game-Logic: 
 
 ### 0. Allgemein
 
