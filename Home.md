@@ -3,7 +3,9 @@ Welcome to the Polyparty wiki!
 Used Resources:
 Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise/game/Scene.
 
-# TODOS [M:Meike; Fa:Fabian; Fe:Felix]
+# TODOS 
+
+[M:Meike; Fa:Fabian; Fe:Felix]
 
 ## Framework
 
