@@ -1,9 +1,22 @@
 Welcome to the Polyparty wiki!
 
 Used Resources:
+Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise/game/Scene.
 
-Models:
-[Cloister Garden](https://poly.pizza/m/9kOXKJvTgKS) by [Bruno Oliveira](https://poly.pizza/u/Bruno%20Oliveira) [[CC-BY](https://creativecommons.org/licenses/by/3.0/)] via Poly Pizza
-[Hand Rake](https://poly.pizza/m/svzOLCZ74s) by[CreativeTrio](https://poly.pizza/u/CreativeTrio)
-[Gardening Trowel](https://poly.pizza/m/3Jrn0djxEEF) by [Pookage Hayes](https://poly.pizza/u/Pookage%20Hayes) [[CC-BY](https://creativecommons.org/licenses/by/3.0/)] via Poly Pizza
-[Slug](https://poly.pizza/m/4V7YbLSe8h-) by [Poly by Google](https://poly.pizza/u/Poly%20by%20Google) [[CC-BY](https://creativecommons.org/licenses/by/3.0/)] via Poly Pizza
+TODOS [M:Meike; Fa:Fabian; Fe:Felix]
+
+- Modelle zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M]
+
+- Shaderimplementierung: Cel-Shading und/oder Shadow-Mapping angucken
+
+- Skybox-Implementierung [Fa]
+
+- Game-Logic: 
+--- Springen (gravity faken maybe)
+--- Timing beim Springen (oder Collision)
+--- "Point and Click" (?) und Teleportierung (von Overworld zu einzelnen Games) -> Kamerapositionen
+--- Collision (statisch, für nicht-bewegende Objekte z.B. Bäume im Garten)
+
+- 2-Spieler-Lösung (Kamera wie?)
+
+
