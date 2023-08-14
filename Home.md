@@ -15,7 +15,7 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 - Spielfiguren raussuchen und in OpenGL laden [M]
 
-### Shaderimplementierung
+### Shader-Implementierung
 
 - Cel-Shading (Toon Shading) und/oder Shadow-Mapping angucken
 
