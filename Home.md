@@ -17,7 +17,7 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 ### Shader-Implementierung
 
-- Cel-Shading (Toon Shading) und/oder Shadow-Mapping angucken
+- Cel-Shading (Toon Shading) und/oder Shadow-Mapping
 
 - Licht/Schatten (Tageslicht)
 
