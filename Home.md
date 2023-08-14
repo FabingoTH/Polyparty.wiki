@@ -17,9 +17,11 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 ### Shaderimplementierung
 
 - Cel-Shading (Toon Shading) und/oder Shadow-Mapping angucken
+
 - Licht/Schatten (Tageslicht)
 
 ### Skybox-Implementierung 
+
 - mit extra Code oder einfache Kugel mit Textur [Fa - DONE (erstmal)]
 
 
@@ -51,7 +53,6 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 2.5 fixed Cam 
 
 3.4 Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (dem Gartenschlauch entsprechendes Seil in grün o.ä.)
-
 
 ### 3. Sortierspiel
 
