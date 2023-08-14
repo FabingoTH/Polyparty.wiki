@@ -3,39 +3,39 @@ Welcome to the Polyparty wiki!
 Used Resources:
 Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise/game/Scene.
 
-TODOS [M:Meike; Fa:Fabian; Fe:Felix]
+# TODOS [M:Meike; Fa:Fabian; Fe:Felix]
 
 
-**- Modelle zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M - DONE für Overworld]**
+## **- Modelle zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M - DONE für Overworld]**
 
 
-** - Spielfiguren raussuchen und Modelle einfügen**
+## **- Spielfiguren raussuchen und Modelle einfügen**
 
 
-**- Shaderimplementierung: Cel-Shading und/oder Shadow-Mapping angucken**
+## **- Shaderimplementierung: Cel-Shading und/oder Shadow-Mapping angucken**
 
 
-**- Skybox-Implementierung [Fa - DONE (erstmal)]**
+## **- Skybox-Implementierung [Fa - DONE (erstmal)]**
 
 
-**- Licht/Schatten (Tageslicht)**
+## **- Licht/Schatten (Tageslicht)**
 
 
-** - Game-Logic: **
+## **- Game-Logic: **
 
-0. Allgemein
+### 0. Allgemein
 
 0.0 Game Interface? ("Choose Your Character", Win Screen, etc.)
 
 0.2 2-Spieler-Lösung (Kamera/Scene Graph wie?)
 
-1. Overworld/Hub
+### 1. Overworld/Hub
 
 1.1 "Press Button to start game" (?) und Teleportierung (von Overworld zu einzelnen Games) -> Kamerapositionen [M]
 
 1.2 Collision (statisch, für nicht-bewegende Objekte z.B. Bäume im Garten) [M]
 
-2. Springseil
+### 2. Springseil
 
 2.1 Springen (gravity faken maybe) 
 
@@ -50,7 +50,7 @@ TODOS [M:Meike; Fa:Fabian; Fe:Felix]
 3.4 Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (dem Gartenschlauch entsprechendes Seil in grün o.ä.)
 
 
-3. Sortierspiel
+### 3. Sortierspiel
 
 3.1 Interaktion mit Objekten/Gegenständen (drag&drop? oder mit keys?)
 
