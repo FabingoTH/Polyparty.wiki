@@ -5,14 +5,13 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 # TODOS [M:Meike; Fa:Fabian; Fe:Felix]
 
-## Framework:
+## Framework
 
 ### Modelle 
 
 - zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M - DONE für Overworld]
 
 - Spielfiguren raussuchen und in OpenGL laden [M]
-
 
 ### Shaderimplementierung
 
@@ -26,7 +25,7 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 
 
-## Game-Logic: 
+## Game-Logic
 
 ### Allgemein
 
