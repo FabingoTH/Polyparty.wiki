@@ -43,9 +43,9 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 ### Springseil
 
-- Springen (gravity faken maybe) 
+- Springen (gravity faken maybe) [Fe]
 
-- Timing beim Springen (oder Collision)
+- Timing beim Springen (oder Collision) [Fe]
 
 - Seil animieren
 
