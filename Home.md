@@ -47,11 +47,11 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 - Timing beim Springen (oder Collision) [Fe]
 
-- Seil animieren
+- Seil animieren [Fe]
 
-- allg. Game Logic (wann verloren/gewonnen, etc.)
+- allg. Game Logic (wann verloren/gewonnen, etc.) [Fe]
 
-- fixed Cam 
+- fixed Cam [Fe]
 
 - Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (dem Gartenschlauch entsprechendes Seil in grün o.ä.)
 
