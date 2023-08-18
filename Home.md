@@ -31,7 +31,7 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 ### Allgemein
 
-- Game Interface? ("Choose Your Character", Win Screen, etc.)
+- Game Interface? ("Choose Your Character", Win Screen, o.ä.) [Fa]
 
 - 2-Spieler-Lösung (Kamera/Scene Graph wie?) [M]
 
