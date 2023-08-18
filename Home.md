@@ -39,7 +39,7 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 - "Press Button to start game" (?) und Teleportierung (von Overworld zu einzelnen Games) -> Kamerapositionen [M]
 
-- Collision (statisch, für nicht-bewegende Objekte z.B. Bäume im Garten) [M]
+- Collision (statisch, für nicht-bewegende Objekte z.B. Gartenwände) [M - Done]
 
 ### Springseil
 
