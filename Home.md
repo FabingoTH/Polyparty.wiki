@@ -33,7 +33,7 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 - Game Interface? ("Choose Your Character", Win Screen, etc.)
 
-- 2-Spieler-Lösung (Kamera/Scene Graph wie?)
+- 2-Spieler-Lösung (Kamera/Scene Graph wie?) [M]
 
 ### Overworld/Hub
 
