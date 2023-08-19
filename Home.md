@@ -15,6 +15,8 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 - Spielfiguren raussuchen und in OpenGL laden [M]
 
+- Hüpfanimation [Fa - DONE]
+
 ### Shader-Implementierung
 
 - Cel-Shading (Toon Shading) und/oder Shadow-Mapping [Fe]
@@ -26,7 +28,6 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 - mit extra Code oder einfache Kugel mit Textur [Fa - DONE (erstmal)]
 
 
-
 ## Game-Logic
 
 ### Allgemein
@@ -34,6 +35,8 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 - Game Interface? ("Choose Your Character", Win Screen, o.ä.) [Fa]
 
 - 2-Spieler-Lösung (Kamera/Scene Graph wie?) [M]
+
+- Orbit Camera [Fa]
 
 ### Overworld/Hub
 
