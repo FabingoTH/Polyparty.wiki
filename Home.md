@@ -11,9 +11,9 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 ### Modelle 
 
-- zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M - DONE für Overworld]
+- zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M - DONE für Overworld, WIP für Memorize Game]
 
-- Spielfiguren raussuchen und in OpenGL laden [M]
+- Spielfiguren raussuchen und in OpenGL laden [M - bis jetzt: Eichhörnchen + Schnecke]
 
 - Hüpfanimation [Fa - DONE]
 
@@ -21,7 +21,6 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 - Cel-Shading (Toon Shading) und/oder Shadow-Mapping [Fe]
 
-- Licht/Schatten (Tageslicht)
 
 ### Skybox-Implementierung 
 
@@ -32,15 +31,15 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 ### Allgemein
 
-- Game Interface? ("Choose Your Character", Win Screen, o.ä.) [Fa]
+- Game Interface? ("Choose Your Character", Win Screen, o.ä.) [Fa] // kinda cancelled bzw. wird einfach in blender gemacht
 
-- 2-Spieler-Lösung (Kamera/Scene Graph wie?) [M]
+- 2-Spieler-Lösung (Kamera/Scene Graph wie?) [M/Fa - done more or less]
 
-- Orbit Camera [Fa]
+- Orbit Camera [Fa - Done]
 
 ### Overworld/Hub
 
-- "Press Button to start game" (?) und Teleportierung (von Overworld zu einzelnen Games) -> Kamerapositionen [M]
+- "Press Button to start game" (?) und Teleportierung (von Overworld zu einzelnen Games) -> Kamerapositionen [Fa - Done] - gelöst: Scene-Wechsel
 
 - Collision (statisch, für nicht-bewegende Objekte z.B. Gartenwände) [M - Done]
 
@@ -58,15 +57,17 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 - Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (dem Gartenschlauch entsprechendes Seil in grün o.ä.)
 
-### Sortierspiel
+### Memorize-Spiel [M]
 
-- Interaktion mit Objekten/Gegenständen (drag&drop? oder mit keys?)
+- Interaktion mit Objekten/Gegenständen (mit keys?) [M - Done]
 
-- fixed Cam (Perspektivenwechsel - first person?)
+- fixed Cam (Perspektivenwechsel - first person?) [M - Done]
 
-- allg. Game Logic (Wie wird die Ordnung der Gegenstände geprüft? Wie wird die Richtigkeit überprüft? Zeitlimit? Abbruch wenn einer alles richtig hat? ...)
+- allg. Game Logic (Wie wird die Richtigkeit überprüft? Win Handling, etc.) [M - Done] 
 
-- Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (vllt. gleiche Gegenstände o.ä.)
+- Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (vllt. gleiche Gegenstände o.ä.) [M]
+
+### Racing-Game [Fa] (?)
 
 
 
