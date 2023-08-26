@@ -11,7 +11,7 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 ### Modelle 
 
-- zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M - DONE für Overworld, WIP für Memorize Game]
+- zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M - DONE für Overworld + Memorize Game]
 
 - Spielfiguren raussuchen und in OpenGL laden [M - bis jetzt: Eichhörnchen + Schnecke]
 
@@ -63,9 +63,9 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 - fixed Cam (Perspektivenwechsel - first person?) [M - Done]
 
-- allg. Game Logic (Wie wird die Richtigkeit überprüft? Win Handling, etc.) [M - Done] 
+- allg. Game Logic (Wie wird die Richtigkeit überprüft? Win Handling, etc.) [M] 
 
-- Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (vllt. gleiche Gegenstände o.ä.) [M]
+- Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (vllt. gleiche Gegenstände o.ä.) [M - Done]
 
 ### Racing-Game [Fa] (?)
 
