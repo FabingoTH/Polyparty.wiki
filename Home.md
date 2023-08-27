@@ -11,11 +11,11 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 ### Modelle 
 
-- zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M - DONE für Overworld + Memorize Game]
+- zu Scene hinzufügen (+ Texturen/TexMapping in Blender hinzufügen) [M]
 
 - Spielfiguren raussuchen und in OpenGL laden [M - bis jetzt: Eichhörnchen + Schnecke]
 
-- Hüpfanimation [Fa - DONE]
+- Hüpfanimation [Fa]
 
 ### Shader-Implementierung
 
@@ -24,50 +24,54 @@ Models via https://poly.pizza/. For detailled credits see ../kotlin/cga/exercise
 
 ### Skybox-Implementierung 
 
-- mit extra Code oder einfache Kugel mit Textur [Fa - DONE (erstmal)]
+- mit extra Code oder einfache Kugel mit Textur [Fa]
 
 
 ## Game-Logic
 
 ### Allgemein
 
-- Game Interface? ("Choose Your Character", Win Screen, o.ä.) [Fa] // kinda cancelled bzw. wird einfach in blender gemacht
+- Game Interface? (Win Screen o.ä.) [Fe/M]
 
-- 2-Spieler-Lösung (Kamera/Scene Graph wie?) [M/Fa - done more or less]
+- 2-Spieler-Lösung  [M/Fa/Fe]
 
-- Orbit Camera [Fa - Done]
+- Orbit Camera [Fa]
 
 ### Overworld/Hub
 
-- "Press Button to start game" (?) und Teleportierung (von Overworld zu einzelnen Games) -> Kamerapositionen [Fa - Done] - gelöst: Scene-Wechsel
+- "Press Button to start game" [M] und Teleportierung (von Overworld zu einzelnen Games) -> Kamerapositionen [Fa] - gelöst: Scene-Wechsel
 
-- Collision (statisch, für nicht-bewegende Objekte z.B. Gartenwände) [M - Done]
+- Collision (statisch, für nicht-bewegende Objekte z.B. Gartenwände) [M]
 
-### Springseil
+### Springseil [Fe]
 
-- Springen (gravity faken maybe) [Fe]
+- Springen
 
-- Timing beim Springen (oder Collision) [Fe]
+- Timing beim Springen (oder Collision)
 
-- Seil animieren [Fe]
+- Seil animieren
 
-- allg. Game Logic (wann verloren/gewonnen, etc.) [Fe]
+- allg. Game Logic (wann verloren/gewonnen, etc.)
 
-- fixed Cam [Fe]
+- fixed Cam
 
-- Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (dem Gartenschlauch entsprechendes Seil in grün o.ä.)
+- Spielort (wo man hinteleportiert wird) gestalten
 
 ### Memorize-Spiel [M]
 
-- Interaktion mit Objekten/Gegenständen (mit keys?) [M - Done]
+- Interaktion mit Objekten/Gegenständen (mit keys?)
 
-- fixed Cam (Perspektivenwechsel - first person?) [M - Done]
+- fixed Cam (Perspektivenwechsel - first person?)
 
-- allg. Game Logic (Wie wird die Richtigkeit überprüft? Win Handling, etc.) [M] 
+- allg. Game Logic (Wie wird die Richtigkeit überprüft? Win Handling, etc.)
 
-- Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (vllt. gleiche Gegenstände o.ä.) [M - Done]
+- Spielort (wo man hinteleportiert wird) gestalten - am Besten im Einklang mit dem main-Garten (vllt. gleiche Gegenstände o.ä.)
 
-### Racing-Game [Fa] (?)
+### Racing-Game [Fa] 
+
+- Split Screen + Split Steuerung
+
+- Game Logic (zB Win Collision)
 
 
 
